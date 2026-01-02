@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Market Grocery</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  background:#fff;
+   font-family:'Nunito Sans', sans-serif;
+}
+/* *****Head*** */
+.top-header{
+  display:flex;
+  align-items:center;
+  padding:15px 40px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.logo img{
+  width:280px;
+}
+
+.logo-text h3{
+  color:orange;
+  line-height:18px;
+}
+
+.logo-text p{
+  font-size:12px;
+  color:#7cb342;
+}
+
+.search-box{
+  flex:1;
+  margin:0 40px;
+  background:#4caf50;
+  border-radius:50px;
+  /* padding: 30px; */
+
+  padding:10px 15px;
+  display:flex;
+  align-items:center;
+}
+
+.butt{
+  /* flex:1; */
+  margin:0 40px;
+  background:#4caf50;
+  border-radius:50px;
+  /* padding: 30px; */
+
+  padding:10px 15px;
+  display:flex;
+  align-items:center;
+}
+
+.search-box input{
+  flex:1;
+  border:none;
+  background:none;
+  outline:none;
+  color:#fff;
+  font-size:20px;
+  padding-left:10px;
+}
+
+.search-box input::placeholder{
+  color:#fff;
+}
+
+.search-icon{
+  background:white;
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.search-icon i{
+  color:#4caf50;
+}
+
+.header-icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.header-icons i{
+  font-size:25px;
+  cursor:pointer;
+}
+
+.profile{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.menu{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:10px 0 20px;
+  font-size:20px;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#222;
+}
+
+.menu a.active{
+  color:#4caf50;
+}
+
+/* *****Head*** */
+
+
+ /* Hero Section */
+        .hero-section {
+            
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            margin-bottom: 60px;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #2E7D32;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h1 span {
+            color: #4CAF50;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+        }
+
+
+         /* Why Section */
+        .why-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: orange;
+            margin-bottom: 15px;
+        }
+
+        .section-title p {
+            color: #777;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .why-grid {
+            display: grid;
+             grid-template-columns: repeat(5, 1fr); 
+            gap: 25px;
+        }
+
+        .why-card {
+            background-color: rgb(237, 232, 232);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .why-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .why-icon {
+            width: 80px;
+            height: 80px;
+            background-color: #f1f8e9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+            color: #4CAF50;
+        }
+        .why-icon img{
+            width: 120px;
+        }
+        .why-card h3 {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .why-card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+
+        /* Categories Section */
+        .categories-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #2E7D32;
+            margin-bottom: 15px;
+        }
+
+        .section-title p {
+            color: #777;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 25px;
+        }
+
+        .category-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-icon {
+            width: 80px;
+            height: 80px;
+            background-color: #f1f8e9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+            color: #4CAF50;
+        }
+      .category-icon img{
+            width: 120px;
+        }
+        .category-card h3 {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .category-card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* Featured Products */
+        /* .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+         */
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 55px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        /* Wishlist Icon */
+        .wishlist {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 36px;
+            height: 36px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            z-index: 2;
+        }
+        
+        .wishlist i {
+            color: #ff4757;
+            font-size: 18px;
+        }
+        
+        /* Discount Badge */
+        .discount {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #ff4757;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+            z-index: 2;
+        }
+        
+        /* Product Image */
+        .product-image {
+            height: 220px;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Product Info */
+        .product-info {
+            padding: 20px;
+        }
+        
+        .category {
+            color: #2ecc71;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        
+        .product-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .weight {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .price {
+            color: #2ecc71;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        
+        .old-price {
+            color: #999;
+            text-decoration: line-through;
+            font-size: 16px;
+            margin-right: 8px;
+        }
+        
+        /* Rating */
+        .rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #ffa502;
+        }
+        
+        .rating-number {
+            color: #666;
+            margin-left: 8px;
+            font-size: 14px;
+        }
+        
+        /* Add to Cart Button */
+        .add-to-cart {
+            width: 100%;
+            padding: 12px;
+            background: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .add-to-cart:hover {
+            background: #27ae60;
+        }
+        .deal-section{
+  padding:60px;
+  text-align:center;
+}
+
+.deal-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:50px;                /* ⭐ PERFECT GAP BETWEEN BOTH BANNERS */
+  margin-top:40px;
+}
+
+.deal-card img{
+  width:70%;
+  height:230px;
+  object-fit:cover;
+  border-radius:25px;     /* ⭐ Rounded like your design */
+}
+
+.deal-card p{
+  margin:20px 0;
+}
+
+.deal-card button{
+  background:#4CAF50;
+  color:white;
+  border:none;
+  padding:10px 30px;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+        
+        /* Hover Effects */
+        .product-card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .products {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+
+        .faq{
+  width:80%;
+  margin:60px auto;
+  font-family:'Nunito Sans', sans-serif;
+}
+
+.faq-item{
+  background:#fff;
+  border-radius:10px;
+  padding:20px;
+  margin-bottom:20px;
+  box-shadow:0 0 8px rgba(0,0,0,0.05);
+}
+
+.faq-question{
+  font-size:20px;
+  font-weight:600;
+  display:flex;
+  justify-content:space-between;
+  cursor:pointer;
+}
+
+.faq-answer{
+  margin-top:15px;
+  display:none;
+  color:#555;
+}
+
+.faq-item.active .faq-answer{
+  display:block;
+}
+
+.faq-item.active span{
+  transform:rotate(180deg);
+}
+
+/* *****Foot*** */
+
+.footer{
+  background:#e89f0c;
+  padding:40px 60px 20px;
+}
+
+.footer-main{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.footer-left{
+  width:220px;
+}
+
+.footer-left .logo{
+  width:250px;
+}
+
+.footer-left h3{
+  margin:5px 0 0;
+  color:#2f7d32;
+}
+
+.footer-left p{
+  margin:0;
+  color:#4caf50;
+  font-size:13px;
+}
+
+.footer-left h4{
+  margin-top:15px;
+}
+
+.social i{
+  background:white;
+  color:black;
+  padding:8px 10px;
+  border-radius:6px;
+  margin-right:8px;
+  cursor:pointer;
+  text-align: center;
+}
+.social img{
+
+  /* text-align: center; */
+  width: 50px;
+  /* padding: 30px 10px; */
+}
+
+.footer-col h4{
+  margin-bottom:10px;
+}
+
+.footer-col p{
+  margin:6px 0;
+  cursor:pointer;
+}
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  margin-top:25px;
+  padding-top:10px;
+  border-top:1px solid rgba(0,0,0,0.2);
+  font-size:14px;
+}
+.add-btn{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:8px 18px;
+  border-radius:30px;
+  border:2px solid #ddd;
+  background:#fff;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.add-btn:hover{
+  background:#f7f7f7;
+}
+
+.cart{
+  width:34px;
+  height:34px;
+  background:#F29B03;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:16px;
+}
+
+
+        /* Mobile Menu Toggle */
+        .mobile-menu-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #333;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .categories-grid,
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            .main-nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                height: 100vh;
+                background-color: white;
+                padding: 80px 40px;
+                transition: right 0.3s;
+                z-index: 999;
+                box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            .main-nav.active {
+                right: 0;
+            }
+            
+            .main-nav ul {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .categories-grid,
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .search-box input {
+                width: 150px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .categories-grid,
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            
+            .top-bar-content {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+.but{
+
+  color:#ebe7e7;
+  background:green;
+
+}
+
+
+/* Hidden Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 250px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: none; /* Hidden by default */
+    z-index: 1000;
+}
+
+.dropdown-menu.show {
+    display: block; /* Shown when JS toggles it */
+}
+
+.dropdown-menu h3 {
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 18px;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.dropdown-menu li a:hover {
+    background: #f1f1f1;
+}
+
+.profile-img{
+  width: 50px;
+}
+
+.user-icons{
+  display: flex;
+  align-items: center;
+  gap: 22px; 
+}
+
+.profile-img{
+  width: 55px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+
+}
+
+.icon{
+  font-size: 22px;
+  color: #000;
+  cursor: pointer;
+}
+.icon:hover{
+  color: #FF3B30;
+}
+
+
+.header-icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.header-icons i{
+  font-size:25px;
+  cursor:pointer;
+}
+
+.profile{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.menu{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:10px 0 20px;
+  font-size:20px;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#222;
+}
+
+.menu a.active{
+  color:#4caf50;
+}
+
+
+        /* Profile Styling */
+
+.user-icons{
+  display: flex;
+  align-items: center;
+  gap: 22px; 
+}                                          
+
+.profile-img{
+  width: 55px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+
+}
+
+.icon{
+  font-size: 22px;
+  color: #000;
+  cursor: pointer;
+}
+.icon:hover{
+  color: #FF3B30;
+}
+
+
+
+/* Hidden Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 250px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: none; /* Hidden by default */
+    z-index: 1000;
+}
+
+.dropdown-menu.show {
+    display: block; /* Shown when JS toggles it */
+}
+
+.dropdown-menu h3 {
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 18px;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.dropdown-menu li a:hover {
+    background: #f1f1f1;
+}
+
+/* *****Foot*** */
+</style>
+</head>
+<body>
+
+
+<!-- ******Header*********** -->
+<header class="top-header">
+
+  <div class="logo">
+    <img src="logo.png">
+    <!-- <div class="logo-text">
+      <h3>The Market</h3>
+      <p>grocery.com</p>
+    </div> -->
+  </div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <div class="search-icon">
+      <i class="fa fa-search"></i>
+    </div>
+  </div>
+
+
+   <div class="user-icons" onclick="toggleMenu()">
+  <img src="profile-pic.png" alt="Profile" class="profile-img">
+   <div class="dropdown-menu" id="profileMenu">
+                <h3>My Accounts</h3>
+                <hr>
+                <ul>
+                    <li><a href="pers.html">Personal Information</a></li>
+                    <li><a href="order.html">My Order</a></li>
+                    <li><a href="order.html">Tracking Order</a></li>
+                    <li><a href="pwd.html">Password Manager</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </div>
+<br>     <a href="wishlist.html">
+  <img src="heart1.png" width="35"></a>
+  <br>     <a href="cart.html">
+  <img src="cart.png" width="30"></a> 
+  <br>     <a href="notify.html">
+  <img src="bell.png" width="30"></a>   
+   </div>
+  </div>
+
+</header>
+
+<nav class="menu">
+  <a href="why.html">Home</a>
+  <a href="shop.html">Shopping</a>
+  <a href="filter1a.html">Categories</a>
+  <a href="blogs.html">Blogs</a>
+  <a href="contact us.html">Contact us</a>
+  <a href="about us.html">About us</a>
+</nav>
+
+<!-- ***Head***** -->
+
+
+
+ <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-content">
+           
+
+            <img src="why-p1.png">
+              </div> 
+            
+        </div>
+    </section>  
+    
+     <!-- Why Section -->
+    <section class="why-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Us!</h2>
+                </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                       <img src="1.png">
+                    </div>
+                    <br><h3>Fresh & Handpicked</h3>
+                  
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <img src="2.png">
+                    </div>
+                   <br> <h3>Fast & Reliable Delivery</h3>
+                   
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <img src="3a.png">
+                    </div>
+                    <br><h3>Affordable Pricdes</h3>
+                    
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                       <img src="4.png">
+                    </div>
+                    <br><h3>Wide Variety</h3>
+                    
+                </div>
+            
+             <div class="why-card">
+                    <div class="why-icon">
+                        <img src="5.png">
+                    </div>
+                   <br> <h3>Quality & Trust</h3>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Categories</h2>
+                  </div>
+            <div class="categories-grid">
+
+
+                <div class="category-card">
+                    <div class="category-icon">
+                      <img src="c1.png">
+                    </div>
+                    <br><h3>Fresh Fruits</h3>                   
+                </div>
+
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <img src="c2.png">
+                    </div>
+                   <br> <h3>Vegetables</h3>
+                    
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <img src="c3.png">
+                    </div>
+                    <br><h3>Dairy & Eggs</h3>
+                  <br>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <img src="c4.png">
+                    </div>
+                    <br><h3>Bakery</h3>
+                    
+                </div>
+
+                
+                <div class="category-card">
+                    <div class="category-icon">
+                      <img src="c5.png">
+                    </div>
+                    <br><h3>Fresh Fruits</h3>                   
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   
+    <!-- DEAL SECTION -->
+ 
+    <section class="deal-section">
+  <h3>Deals flat 25% off</h3>
+
+  <div class="deal-grid">
+
+    <div class="deal-card">
+      <img src="d1.png">
+      <p>Fresh vegetables have 25% OFF</p>
+      <button><a href="filter1a.html" style="text-decoration:none";>Shop now</a></button>
+    </div>
+
+    <div class="deal-card">
+      <img src="d2.png">
+      <p>Fresh fruits have 25% OFF</p>
+      <button><a href="filter1a.html" style="text-decoration:none";>Shop now</a></button>
+    </div>
+
+  </div>
+</section>
+
+
+ <div class="container">
+        <h1>Featured Products</h1>
+        
+        <div class="products">
+            <!-- Product 1: Fresh Strawberry -->
+            <div class="product-card">
+                <div class="wishlist">
+                    <i class="far fa-heart"></i>
+                </div>
+                <div class="product-image">
+                    <img src="f1.png" alt="Fresh Strawberry">
+                </div>
+                <div class="product-info">
+                    <div class="category">Fruits</div>
+                    <div class="product-name">Fresh Strawberry</div>
+                    <div class="details">
+                        <span class="weight">500g</span>
+                        <span class="price">$56</span>
+                    </div>
+                    
+                    <button class="add-btn">
+                      Add
+                    <span class="cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     </span>
+                      </button>
+                </div>
+            </div>
+            
+            <!-- Product 2: Fresh Combo -->
+            <div class="product-card">
+                <div class="wishlist">
+                    <i class="far fa-heart"></i>
+                </div>
+                <div class="discount">20% off</div>
+                <div class="product-image">
+                    <img src="f2.png" alt="Fresh Combo">
+                </div>
+                <div class="product-info">
+                    <div class="category">Vegetables</div>
+                    <div class="product-name">Fresh Combo</div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="rating-number">4.5</span>
+                    </div>
+                    <div class="details">
+                        <span class="weight">500g</span>
+                        <div>
+                            <span class="old-price">$70</span>
+                            <span class="price">$56</span>
+                        </div>
+                    </div>
+                    
+                    <button class="add-btn">
+                      Add
+                    <span class="cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     </span>
+                      </button>
+                </div>
+            </div>
+            
+            <!-- Product 3: Fresh Lemon -->
+            <div class="product-card">
+                <div class="wishlist">
+                    <i class="far fa-heart"></i>
+                </div>
+                <div class="product-image">
+                    <img src="f3.png" alt="Fresh Lemon">
+                </div>
+                <div class="product-info">
+                    <div class="category">Fruits</div>
+                    <div class="product-name">Fresh Lemon</div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="rating-number">4.5</span>
+                    </div>
+                    <div class="details">
+                        <span class="weight">500g</span>
+                        <span class="price">$56</span>
+                    </div>
+
+
+                    <!-- <button class="add-to-cart">Add to Cart</button> -->
+
+                    <button class="add-btn">
+                      Add
+                    <span class="cart">
+                     <i class="fa-solid fa-cart-shopping"></i>
+                     </span>
+                      </button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+<section class="faq">
+  
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      1.) Do you offer free delivery?
+      <span>⌄</span>
+    </div>
+    <div class="faq-answer">
+      Yes, we offer free standard delivery on all orders above ₹5,000.
+      Express and scheduled delivery options are also available at checkout.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      2.) How long will it take to receive my order?
+      <span>⌄</span>
+    </div>
+    <div class="faq-answer">
+      Most orders are delivered within 5–10 business days.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      3.) Can I return or exchange grocery after purchase?
+      <span>⌄</span>
+    </div>
+    <div class="faq-answer">
+      You can return eligible items within 7 days of delivery.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      4.) How can I contact customer support?
+      <span>⌄</span>
+    </div>
+    <div class="faq-answer">
+      Email: support@furnishop.com <br> Phone: 1800-123-4567
+    </div>
+  </div>
+</section>
+
+<script>
+function toggleFaq(el){
+  el.parentElement.classList.toggle("active");
+}
+</script>
+
+
+    <!-- ******Footer***** -->
+<footer class="footer">
+
+  <div class="footer-main">
+
+    <div class="footer-left">
+      <img class="logo" src="logo1.png">
+       <img src="foot-logo.png" width="70px">
+      <!-- <h3>The Market</h3>
+      <p>grocery.com</p> -->
+
+      <!-- <h4>Follow Us On :</h4> -->
+      <div class="social">
+       
+        <h4>Follow Us On :</h4><br>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-whatsapp"></i>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About us</p>
+      <p>Blog</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Track your order</p>
+      <p>Return</p>
+      <p>FAQ</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>User terms & Conditions</p>
+      <p>Return Policy</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <p>123-456-789</p>
+      <p>example@gmail.com</p>
+      <p>72, north street</p>
+      <p>Mumbai-001</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 My market. All rights reserved.</p><br><br>
+   <br> <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+
+</footer>
+<!-- ***********Footer***** -->
+
+
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('profileMenu');
+    menu.classList.toggle('show');
+}
+
+// Optional: Close menu if user clicks outside of the profile picture
+window.onclick = function(event) {
+    if (!event.target.matches('.profile-img')) {
+        const dropdowns = document.getElementsByClassName("dropdown-menu");
+        for (let i = 0; i < dropdowns.length; i++) {
+            let openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains('show')) {
+                openDropdown.classList.remove('show');
+            }
+        }
+    }
+}
+
+
+</script>
+
+
+
+
+</body>
+</html>
+
+</body>
+</html>

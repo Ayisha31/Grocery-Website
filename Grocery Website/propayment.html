@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+
+
+
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Nunito Sans', sans-serif;
+    }
+
+body{
+  background:#fff;
+}
+
+
+/* HEADER */
+
+.top-header{
+  display:flex;
+  align-items:center;
+  padding:15px 40px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.logo img{
+  width:180px;
+}
+
+.logo-text h3{
+  color:#4caf50;
+  line-height:18px;
+}
+
+.logo-text p{
+  font-size:12px;
+  color:#7cb342;
+}
+
+.search-box{
+  flex:1;
+  margin:0 40px;
+  background:#4caf50;
+  border-radius:50px;
+  /* padding: 30px; */
+
+  padding:10px 15px;
+  display:flex;
+  align-items:center;
+}
+
+.search-box input{
+  flex:1;
+  border:none;
+  background:none;
+  outline:none;
+  color:#fff;
+  font-size:20px;
+  padding-left:10px;
+}
+
+.search-box input::placeholder{
+  color:#fff;
+}
+
+.search-icon{
+  background:white;
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.search-icon i{
+  color:#4caf50;
+}
+
+.header-icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.header-icons i{
+  font-size:25px;
+  cursor:pointer;
+}
+
+.profile{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.menu{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:10px 0 20px;
+  font-size:20px;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#222;
+}
+
+.menu a.active{
+  color:#4caf50;
+}
+
+
+/* HEADER */
+
+
+/* FOOTER */
+
+.footer{
+  background:#e89f0c;
+  padding:40px 60px 20px;
+}
+
+.footer-main{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.footer-left{
+  width:220px;
+}
+
+.footer-left .logo{
+  width:250px;
+}
+
+.footer-left h3{
+  margin:5px 0 0;
+  color:#2f7d32;
+}
+
+.footer-left p{
+  margin:0;
+  color:#4caf50;
+  font-size:13px;
+}
+
+.footer-left h4{
+  margin-top:15px;
+}
+
+.social i{
+  background:white;
+  color:black;
+  padding:8px 10px;
+  border-radius:6px;
+  margin-right:8px;
+  cursor:pointer;
+  text-align: center;
+}
+.social img{
+
+  text-align: center;
+  width: 80px;
+  padding: 30px 10px;
+}
+
+.footer-col h4{
+  margin-bottom:10px;
+}
+
+.footer-col p{
+  margin:6px 0;
+  cursor:pointer;
+}
+
+.footer-bottom{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:20px;
+  font-size:14px;
+}
+/* FOOTER */
+
+
+  .checkout-wrapper{
+  padding:40px;
+  background:#fff6f6;
+}
+
+.steps{
+  background:#4CAF50;
+  padding:12px 30px;
+  border-radius:10px;
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  color:white;
+  margin-bottom:40px;
+}
+
+.steps span{
+  opacity:0.6;
+}
+
+.steps .active{
+  opacity:1;
+  font-weight:600;
+}
+
+.checkout-main{
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+}
+
+.billing-box{
+  background:#4CAF50;
+  padding:30px;
+  width:420px;
+  border-radius:20px;
+  color:#000;
+}
+
+.billing-box h3{
+  margin-bottom:20px;
+}
+
+.billing-box input{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:6px;
+  margin-bottom:12px;
+}
+
+.two-input{
+  display:flex;
+  gap:10px;
+}
+
+.radio-box{
+  margin-top:10px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.order-summary{
+  width:260px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  padding:20px;
+}
+
+.order-summary p{
+  display:flex;
+  justify-content:space-between;
+  margin:6px 0;
+}
+
+.order-summary .total{
+  font-weight:700;
+  font-size:18px;
+}
+
+.order-summary button{
+  width:100%;
+  background:black;
+  color:white;
+  border:none;
+  padding:10px;
+  margin-top:10px;
+  border-radius:6px;
+}
+
+/* Progress Bar */
+.steps{
+  background:#4caf50;
+  width:600px;
+  margin:0 auto 40px;
+  padding:15px;
+  border-radius:20px;
+  display:flex;
+  justify-content:space-around;
+  color:white;
+}
+
+.checkout{
+  background:black;
+  color:white;
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  margin-top:15px;
+}
+
+.steps{
+  width:600px;
+  margin:0 auto 40px;
+  background:#4caf50;
+  padding:15px 30px;
+  border-radius:25px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.step{
+  display:flex;
+  align-items:center;
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+}
+
+.step input{
+  display:none;
+}
+
+.step span{
+  width:14px;
+  height:14px;
+  border:2px solid white;
+  border-radius:50%;
+  margin-right:8px;
+  position:relative;
+}
+
+/* Checked state */
+.step input:checked + span{
+  background:rgb(20, 20, 20);
+}
+
+
+
+/* Hidden Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 250px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: none; /* Hidden by default */
+    z-index: 1000;
+}
+
+.dropdown-menu.show {
+    display: block; /* Shown when JS toggles it */
+}
+
+.dropdown-menu h3 {
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 18px;
+}
+
+.dropdown-menu ul {
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.dropdown-menu li a:hover {
+    background: #f1f1f1;
+}
+
+.profile-img{
+  width: 50px;
+}
+
+.user-icons{
+  display: flex;
+  align-items: center;
+  gap: 22px; 
+}
+
+.profile-img{
+  width: 55px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+
+}
+
+.icon{
+  font-size: 22px;
+  color: #000;
+  cursor: pointer;
+}
+.icon:hover{
+  color: #FF3B30;
+}
+
+
+.header-icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.header-icons i{
+  font-size:25px;
+  cursor:pointer;
+}
+
+.profile{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.menu{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:10px 0 20px;
+  font-size:20px;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#222;
+}
+
+.menu a.active{
+  color:#4caf50;
+}
+
+/* **************** */
+
+
+    </style>
+</head>
+<body>
+
+<!-- ******Header*********** -->
+<header class="top-header">
+
+  <div class="logo">
+    <img src="logo.png">
+    <!-- <div class="logo-text">
+      <h3>The Market</h3>
+      <p>grocery.com</p>
+    </div> -->
+  </div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search product category">
+    <div class="search-icon">
+      <i class="fa fa-search"></i>
+    </div>
+  </div>
+
+
+   <div class="user-icons" onclick="toggleMenu()">
+  <img src="profile-pic.png" alt="Profile" class="profile-img">
+   <div class="dropdown-menu" id="profileMenu">
+                <h3>My Accounts</h3>
+                <hr>
+                <ul>
+                    <li><a href="pers.html">Personal Information</a></li>
+                    <li><a href="order.html">My Order</a></li>
+                    <li><a href="order.html">Tracking Order</a></li>
+                    <li><a href="pwd.html">Password Manager</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+            </div>
+<br>     <a href="wishlist.html">
+  <img src="heart1.png" width="35"></a>
+  <br>     <a href="cart.html">
+  <img src="cart.png" width="30"></a> 
+  <br>     <a href="notify.html">
+  <img src="bell.png" width="30"></a>   
+   </div>
+  </div>
+
+</header>
+
+<nav class="menu">
+  <a href="why.html">Home</a>
+  <a href="shop.html">Shopping</a>
+  <a href="filter1a.html">Categories</a>
+  <a href="blogs.html">Blogs</a>
+  <a href="contact us.html">Contact us</a>
+  <a href="about us.html">About us</a>
+</nav>
+
+<!-- ***Head***** -->
+
+
+    <div class="checkout-wrapper">
+
+<div class="steps">
+  <label class="step">
+    <input type="checkbox" checked>
+    <span></span> Product card
+  </label>
+
+  <label class="step">
+    <input type="checkbox" checked>
+    <span></span> Check out page
+  </label>
+
+  <label class="step">
+    <input type="checkbox">
+    <span></span> Payment page
+  </label>
+</div>
+
+  <div class="checkout-main">
+
+    <div class="billing-box">
+      <h3>Billing Details</h3>
+
+      <div class="two-input">
+        <input type="text" placeholder="First Name*">
+        <input type="text" placeholder="Last Name*">
+      </div>
+
+      <input type="text" placeholder="Country*">
+      <input type="text" placeholder="Street Address*">
+      <input type="text" placeholder="City*">
+      <input type="text" placeholder="State*">
+      <input type="text" placeholder="Zip Code*">
+      <input type="text" placeholder="Phone">
+      <input type="email" placeholder="Email">
+
+      <div class="radio-box">
+        <label><input type="radio" name="addr"> Use a different billing address</label>
+        <label><input type="radio" name="addr"> Same as shipping address</label>
+        
+      </div>
+    </div>
+
+    <div class="order-summary">
+      <h4>Order Summary</h4>
+      <p>Items <span>3</span></p>
+      <p>Subtotal <span>$348</span></p>
+      <p>Shipping <span>Rs.0.0</span></p>
+      <p>Taxes <span>Rs.0.0</span></p>
+      <p>Coupon Discount <span>$100</span></p>
+      <hr>
+      <p class="total">Total <span>$248</span></p>
+      <button>Proceed to Payment</button>
+    </div>
+
+  </div>
+</div>
+
+    
+
+  <!-- Footer -->
+
+<footer class="footer">
+
+  <div class="footer-main">
+
+    <div class="footer-left">
+      <img class="logo" src="logo1.png">
+       <img src="foot-logo.png" width="70px">
+      <!-- <h3>The Market</h3>
+      <p>grocery.com</p> -->
+
+      <!-- <h4>Follow Us On :</h4> -->
+      <div class="social">
+       
+        <h4>Follow Us On :</h4><br>
+
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-whatsapp"></i>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About us</p>
+      <p>Blog</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Track your order</p>
+      <p>Return</p>
+      <p>FAQ</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>User terms & Conditions</p>
+      <p>Return Policy</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <p>123-456-789</p>
+      <p>example@gmail.com</p>
+      <p>72, north street</p>
+      <p>Mumbai-001</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 My market. All rights reserved.</p><br><br>
+   <br> <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+
+</footer>
+
+<!-- Footer -->
+ 
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('profileMenu');
+    menu.classList.toggle('show');
+}
+
+// Optional: Close menu if user clicks outside of the profile picture
+window.onclick = function(event) {
+    if (!event.target.matches('.profile-img')) {
+        const dropdowns = document.getElementsByClassName("dropdown-menu");
+        for (let i = 0; i < dropdowns.length; i++) {
+            let openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains('show')) {
+                openDropdown.classList.remove('show');
+            }
+        }
+    }
+}
+
+
+</script>
+
+</body>
+</html>
